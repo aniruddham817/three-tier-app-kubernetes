@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<html><head><title>Three Tier App</title></head>
+<body><h1>Three Tier App</h1><p>Frontend served by Nginx. API calls go to the backend service.</p>
+<script>fetch('/api/health').then(r=>r.json()).then(d=>document.body.innerHTML+='<p>Backend: '+d.status+'</p>');</script>
+</body></html>
